@@ -1,3 +1,7 @@
+Useful repo with scripts:
+https://github.com/quantumNerd/Quantum-Espresso-Tutorial-2019-Projects
+
+
 Tutorials:
 
 http://rmngbp.cnrs-orleans.fr/pdf/gipaw2017/GIPAW_Tutorial_I.pdf
