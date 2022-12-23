@@ -5,6 +5,9 @@ https://www.materialscloud.org/work/tools/qeinputgenerator
 Useful repo with scripts:
 https://github.com/quantumNerd/Quantum-Espresso-Tutorial-2019-Projects
 
+## With ASE:
+https://github.com/Yavar-Azar/Courses/tree/main/QE/ASE-QE
+
 
 ## Tutorials:
 
