@@ -1,3 +1,7 @@
+## Presentation with sample input:
+
+https://indico.ictp.it/event/7921/session/324/contribution/1274/material/0/0.pdf
+
 ## Prepare structure:
 
 https://www.materialscloud.org/work/tools/qeinputgenerator
