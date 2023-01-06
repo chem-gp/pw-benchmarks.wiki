@@ -2,6 +2,8 @@
 
 https://indico.ictp.it/event/7921/session/324/contribution/1274/material/0/0.pdf
 
+https://advanced-school2018.net/wp-content/uploads/2018/02/Intro_QE.pdf
+
 ## Prepare structure:
 
 https://www.materialscloud.org/work/tools/qeinputgenerator
